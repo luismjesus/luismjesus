@@ -1,56 +1,93 @@
-![Build. Support. Improve. — Software, systems and automation](assets/header.svg)
-
 # Luís Jesus
 
-**IT Technician | Software Developer**  
-Setúbal, Portugal
+![Luís Jesus — IT Technician / Software Developer. Build. Support. Improve.](assets/v2/header.svg)
 
-[Portfolio](https://luismjesus.com) · [Contact](mailto:contact@luismjesus.com)
+[![Portfolio](assets/v2/portfolio.svg)](https://luismjesus.com/en) [![Email](assets/v2/email.svg)](mailto:contact@luismjesus.com) [![GitHub activity](assets/v2/activity.svg)](https://github.com/luismjesus?tab=overview)
 
-## About me
+## 01 — About me
 
-I work in enterprise IT support, Microsoft 365 and systems administration, while developing web applications and automation tools. I enjoy building practical solutions, understanding how systems work and improving everyday workflows.
+I'm an IT technician and software developer based in Portugal. I work in enterprise IT support, Microsoft 365 and systems administration, and build web applications and automation tools that solve practical problems.
 
-- Currently working as an IT Technician (Professional Internship) at Technoedif.
-- Interested in software engineering, infrastructure and self-hosted services.
-- Vocational qualification in Computer Systems Management and Programming (17/20); Professional Aptitude Project (20/20).
+- **Currently:** IT Technician (Professional Internship) at Technoedif.
+- **Background:** Computer Systems Management and Programming — 17/20; Professional Aptitude Project — 20/20.
+- **Focus:** Software engineering, infrastructure, automation and self-hosted services.
 
-## Technical skills
+## 02 — Tech stack
 
 **Languages**
 
-![C](assets/skills/c.svg) ![C++](assets/skills/cpp.svg) ![C#](assets/skills/csharp.svg) ![JavaScript](assets/skills/js.svg) ![TypeScript](assets/skills/ts.svg) ![HTML / CSS](assets/skills/html.svg) ![Dart](assets/skills/dart.svg) ![Lua](assets/skills/lua.svg) ![SQL](assets/skills/sql.svg) ![PowerShell](assets/skills/powershell.svg)
+![C](assets/v2/skills/c.svg) ![C++](assets/v2/skills/cpp.svg) ![C#](assets/v2/skills/csharp.svg) ![JavaScript](assets/v2/skills/js.svg) ![TypeScript](assets/v2/skills/ts.svg) ![HTML](assets/v2/skills/html.svg) ![CSS](assets/v2/skills/css.svg) ![Dart](assets/v2/skills/dart.svg) ![Lua](assets/v2/skills/lua.svg) ![SQL](assets/v2/skills/sql.svg) ![PowerShell](assets/v2/skills/powershell.svg)
 
 **Frameworks & data**
 
-![React](assets/skills/react.svg) ![Next.js](assets/skills/next.svg) ![ASP.NET Core](assets/skills/dotnet.svg) ![Entity Framework](assets/skills/ef.svg) ![Flutter](assets/skills/flutter.svg) ![Firebase](assets/skills/firebase.svg) ![PostgreSQL](assets/skills/postgres.svg)
+![React](assets/v2/skills/react.svg) ![Next.js](assets/v2/skills/next.svg) ![ASP.NET Core](assets/v2/skills/dotnet.svg) ![Entity Framework](assets/v2/skills/ef.svg) ![Flutter](assets/v2/skills/flutter.svg) ![Firebase](assets/v2/skills/firebase.svg) ![PostgreSQL](assets/v2/skills/postgres.svg)
 
 **Systems & infrastructure**
 
-![Windows](assets/skills/windows.svg) ![Microsoft 365](assets/skills/m365.svg) ![Docker Compose](assets/skills/docker.svg) ![Networking](assets/skills/net.svg) ![VPS](assets/skills/vps.svg) ![DNS / Firewalls](assets/skills/dns.svg)
+![Windows](assets/v2/skills/windows.svg) ![Microsoft 365](assets/v2/skills/m365.svg) ![Docker Compose](assets/v2/skills/docker.svg) ![Networking](assets/v2/skills/net.svg) ![VPS](assets/v2/skills/vps.svg) ![DNS / Firewalls](assets/v2/skills/dns.svg)
 
 **Development tools**
 
-![Git](assets/skills/git.svg) ![GitHub](assets/skills/github.svg) ![Vercel](assets/skills/vercel.svg) ![Cloudflare](assets/skills/cloudflare.svg) ![Visual Studio](assets/skills/vs.svg) ![VS Code](assets/skills/vscode.svg)
+![Git](assets/v2/skills/git.svg) ![GitHub](assets/v2/skills/github.svg) ![Vercel](assets/v2/skills/vercel.svg) ![Cloudflare](assets/v2/skills/cloudflare.svg) ![Visual Studio](assets/v2/skills/vs.svg) ![VS Code](assets/v2/skills/vscode.svg)
 
 Complementary tools: Microsoft Office, Adobe Premiere Pro and Photoshop.
 
-## Selected projects
+## 03 — Featured projects
 
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| **[HomeScope](https://github.com/luismjesus/Homescope)** | Self-hosted dashboard for monitoring servers, services and local networks. | React · TypeScript · ASP.NET Core · Docker Compose |
-| **AlertaJá** | Mobile application and web operations centre for managing community alerts. Professional Aptitude Project, 20/20. | Flutter · Firebase |
-| **Contactos JFA** | Internal contact management system used by Amora Parish Council. | ASP.NET Core · PostgreSQL |
-| **ViaGest** | Internal application for tracking incidents and interventions. | Internal web application |
-| **[Portfolio V2](https://luismjesus.com)** | Bilingual portfolio with interactive case studies and project documentation. | Next.js · React · TypeScript |
+### HomeScope
 
-Further project details and public case studies are available on my [portfolio](https://luismjesus.com). Some source repositories are private.
+Self-hosted dashboard for monitoring servers, services and local networks.
 
-## Areas of interest
+`React` · `TypeScript` · `ASP.NET Core` · `Docker Compose`
+
+[Source code](https://github.com/luismjesus/Homescope) · [Case study →](https://luismjesus.com/en/projects/homescope)
+
+### AlertaJá
+
+Mobile application and web operations centre for managing community alerts. Professional Aptitude Project, graded 20/20.
+
+`Flutter` · `Firebase` · `Next.js` · `TypeScript`
+
+[Case study →](https://luismjesus.com/en/projects/alertaja)
+
+### Contactos JFA
+
+Internal contact management system used by Amora Parish Council, with advanced search, imports and role-based access.
+
+`ASP.NET Core` · `PostgreSQL` · `Entity Framework`
+
+[Case study →](https://luismjesus.com/en/projects/contactos-jfa)
+
+### ViaGest
+
+Internal web application for tracking incidents and interventions.
+
+[Case study →](https://luismjesus.com/en/projects/viagest)
+
+### Portfolio V2
+
+Bilingual portfolio featuring interactive case studies and project documentation.
+
+`Next.js` · `React` · `TypeScript`
+
+[Visit portfolio →](https://luismjesus.com/en)
+
+Some source repositories are private. Public case studies provide the project context and technical details.
+
+## 04 — GitHub activity
+
+![Public snapshot, 16 December 2026: 2 public repositories. HomeScope source by file size: C# 62.2%, TypeScript 24.8%, CSS 12.7%, HTML 0.2%.](assets/v2/activity-snapshot.svg)
+
+[View live contribution activity →](https://github.com/luismjesus?tab=overview) · [Public repositories →](https://github.com/luismjesus?tab=repositories)
+
+<sub>Snapshot dated 16 December 2026. Language proportions use the byte sizes of selected source extensions in the public HomeScope repository, not GitHub Linguist or all my work. GitHub's native contribution graph displays activity according to my profile visibility settings.</sub>
+
+## 05 — Current focus
 
 Software engineering · Systems administration · Network infrastructure · Automation · Self-hosted services
 
 ---
 
-[**luismjesus.com**](https://luismjesus.com) · [contact@luismjesus.com](mailto:contact@luismjesus.com)
+**Build practical software. Keep systems reliable. Improve the everyday.**
+
+[luismjesus.com](https://luismjesus.com) · [contact@luismjesus.com](mailto:contact@luismjesus.com)
